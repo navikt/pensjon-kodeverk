@@ -40,12 +40,6 @@ spec:
         - application: pensjon-psak-q5
           namespace: pensjon-q5
           cluster: dev-fss
-        - application: pensjon-pselv-q2
-          namespace: teampensjon
-          cluster: dev-fss
-        - application: pensjon-pselv-q2
-          namespace: teampensjon
-          cluster: dev-gcp
         - application: pensjon-testdata-server-q1
           namespace: pensjontestdata
           cluster: dev-fss

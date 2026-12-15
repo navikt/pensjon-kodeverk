@@ -1,9 +1,9 @@
 # pensjon-kodeverk
 
-Kodeverk som tidligere (og fortsatt) ligger i PEN sin database er trekt ut hit for Psak (og Pselv) for å minke kall til DB.
+Kodeverk som tidligere (og fortsatt) ligger i PEN sin database er trekt ut hit for Psak for å minke kall til DB.
 Dette er en temporær løsning.
 
-Når vi ikke lengre bruker CTI, eller mer enn decode på CTI, vil denne være overflødig og vi kan legge enum i Psak (og Pselv).
+Når vi ikke lengre bruker CTI, eller mer enn decode på CTI, vil denne være overflødig og vi kan legge enum i Psak.
 
 ### Hvordan kjøre lokalt?
 
